@@ -1,25 +1,34 @@
 {
   "board": [
-    "O",
-    "X",
-    "O",
-    "X",
-    "X",
-    "O",
-    "X",
-    "O",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
     ""
   ],
-  "players": [
-    "DashratRajpurohit"
-  ],
+  "players": [],
   "stats": {
     "visitors": 0,
     "bot": 0,
-    "draws": 0
+    "draws": 1
   },
-  "lastGame": null,
+  "lastGame": {
+    "result": "draw",
+    "players": [
+      "DashratRajpurohit"
+    ],
+    "endedAt": "2026-12-26T16:55:18Z"
+  },
   "recentMoves": [
+    {
+      "user": "DashratRajpurohit",
+      "square": 8,
+      "at": "2026-12-26T16:55:18Z"
+    },
     {
       "user": "DashratRajpurohit",
       "square": 6,
@@ -42,6 +51,6 @@
     }
   ],
   "topPlayers": {
-    "DashratRajpurohit": 4
+    "DashratRajpurohit": 5
   }
 }
