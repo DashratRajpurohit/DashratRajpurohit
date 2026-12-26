@@ -2,11 +2,11 @@
   "board": [
     "O",
     "X",
-    "",
+    "O",
     "X",
     "X",
     "O",
-    "",
+    "X",
     "O",
     ""
   ],
@@ -20,6 +20,11 @@
   },
   "lastGame": null,
   "recentMoves": [
+    {
+      "user": "DashratRajpurohit",
+      "square": 6,
+      "at": "2026-12-26T16:54:50Z"
+    },
     {
       "user": "DashratRajpurohit",
       "square": 3,
@@ -37,6 +42,6 @@
     }
   ],
   "topPlayers": {
-    "DashratRajpurohit": 3
+    "DashratRajpurohit": 4
   }
 }
